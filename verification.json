@@ -1,0 +1,238 @@
+{
+  "source": "https://aeb.win.tue.nl/codes/Andw.html",
+  "snapshot": "2026-12-12",
+  "snapshot_sha256": "17f9c7963cb0e72980c3357e61589d09456f2d328555558adfadce1c7f18a8fb",
+  "codes": [
+    {
+      "n": 36,
+      "d": 8,
+      "w": 7,
+      "size": 777,
+      "minimum_distance": 8,
+      "pairs_checked": 301476,
+      "distance_histogram": {
+        "8": 44383,
+        "10": 75277,
+        "12": 124936,
+        "14": 56880
+      },
+      "sha256": "b397561d692162adaf0a6844da767ddd81d4775d5f2b6203a08d374a341b658c",
+      "valid": true,
+      "baseline": 775,
+      "improvement_percent": 0.25806451612903225,
+      "meets_0_1_percent": true,
+      "subsets_checked": 27195,
+      "file": "36-8-7.txt"
+    },
+    {
+      "n": 37,
+      "d": 8,
+      "w": 7,
+      "size": 907,
+      "minimum_distance": 8,
+      "pairs_checked": 410871,
+      "distance_histogram": {
+        "8": 56774,
+        "10": 99387,
+        "12": 172999,
+        "14": 81711
+      },
+      "sha256": "bcedbac15803ffff39b49092d6ba6d5d8f60cfcf5b592a43a773a37947e4851f",
+      "valid": true,
+      "baseline": 873,
+      "improvement_percent": 3.8946162657502863,
+      "meets_0_1_percent": true,
+      "subsets_checked": 31745,
+      "file": "37-8-7.txt"
+    },
+    {
+      "n": 37,
+      "d": 8,
+      "w": 6,
+      "size": 286,
+      "minimum_distance": 8,
+      "pairs_checked": 40755,
+      "distance_histogram": {
+        "8": 12094,
+        "10": 14894,
+        "12": 13767
+      },
+      "sha256": "127bd6e1436737650136db3f86dafb26d3555fc93601abde0a86b19c812b09ea",
+      "valid": true,
+      "baseline": 284,
+      "improvement_percent": 0.704225352112676,
+      "meets_0_1_percent": true,
+      "subsets_checked": 5720,
+      "file": "37-8-6.txt"
+    },
+    {
+      "n": 38,
+      "d": 8,
+      "w": 6,
+      "size": 309,
+      "minimum_distance": 8,
+      "pairs_checked": 47586,
+      "distance_histogram": {
+        "8": 13472,
+        "10": 17645,
+        "12": 16469
+      },
+      "sha256": "1bbacc7700af5676210368ce83c9dfbd26a4a4bd5f02525b4def9dbd26284055",
+      "valid": true,
+      "baseline": 308,
+      "improvement_percent": 0.3246753246753247,
+      "meets_0_1_percent": true,
+      "subsets_checked": 6180,
+      "file": "38-8-6.txt"
+    },
+    {
+      "n": 38,
+      "d": 8,
+      "w": 7,
+      "size": 1042,
+      "minimum_distance": 8,
+      "pairs_checked": 542361,
+      "distance_histogram": {
+        "8": 70781,
+        "10": 127505,
+        "12": 231074,
+        "14": 113001
+      },
+      "sha256": "d19990b8765193fbc8b88aab0fe2cb172c214521eed47bcb0496482e0bdb2000",
+      "valid": true,
+      "baseline": 992,
+      "improvement_percent": 5.040322580645161,
+      "meets_0_1_percent": true,
+      "subsets_checked": 36470,
+      "file": "38-8-7.txt"
+    },
+    {
+      "n": 38,
+      "d": 10,
+      "w": 8,
+      "size": 293,
+      "minimum_distance": 10,
+      "pairs_checked": 42778,
+      "distance_histogram": {
+        "10": 10865,
+        "12": 12182,
+        "14": 14389,
+        "16": 5342
+      },
+      "sha256": "85ef1c498b6bf7bd4ecc2b3c1d4928e26e43fee8a78c224bc4b7f27cf5df019d",
+      "valid": true,
+      "baseline": 292,
+      "improvement_percent": 0.3424657534246575,
+      "meets_0_1_percent": true,
+      "subsets_checked": 20510,
+      "file": "38-10-8.txt"
+    },
+    {
+      "n": 39,
+      "d": 8,
+      "w": 7,
+      "size": 1237,
+      "minimum_distance": 8,
+      "pairs_checked": 764466,
+      "distance_histogram": {
+        "8": 94492,
+        "10": 173170,
+        "12": 328837,
+        "14": 167967
+      },
+      "sha256": "dab1ce5200511b68274c530da8196d0397a049eaa5929f47bd4e727f6299380a",
+      "valid": true,
+      "baseline": 1160,
+      "improvement_percent": 6.637931034482759,
+      "meets_0_1_percent": true,
+      "subsets_checked": 43295,
+      "file": "39-8-7.txt"
+    },
+    {
+      "n": 40,
+      "d": 8,
+      "w": 7,
+      "size": 1308,
+      "minimum_distance": 8,
+      "pairs_checked": 854778,
+      "distance_histogram": {
+        "8": 97936,
+        "10": 193732,
+        "12": 368735,
+        "14": 194375
+      },
+      "sha256": "f28f1769f00b638e9b19e6f80aa798f8f93add97b2593861ea26ac55564ea891",
+      "valid": true,
+      "baseline": 1231,
+      "improvement_percent": 6.255077173030057,
+      "meets_0_1_percent": true,
+      "subsets_checked": 45780,
+      "file": "40-8-7.txt"
+    },
+    {
+      "n": 41,
+      "d": 8,
+      "w": 7,
+      "size": 1393,
+      "minimum_distance": 8,
+      "pairs_checked": 969528,
+      "distance_histogram": {
+        "8": 102592,
+        "10": 218964,
+        "12": 419263,
+        "14": 228709
+      },
+      "sha256": "715d6afa7209befd1ff68e0e7d8d02e6e25651a7d9475f06135d52fa7b9679f2",
+      "valid": true,
+      "baseline": 1308,
+      "improvement_percent": 6.4984709480122325,
+      "meets_0_1_percent": true,
+      "subsets_checked": 48755,
+      "file": "41-8-7.txt"
+    },
+    {
+      "n": 42,
+      "d": 8,
+      "w": 7,
+      "size": 1497,
+      "minimum_distance": 8,
+      "pairs_checked": 1119756,
+      "distance_histogram": {
+        "8": 109533,
+        "10": 250836,
+        "12": 484809,
+        "14": 274578
+      },
+      "sha256": "10cc6914b6bb595e63454b49ce2323d605c82dff403129230a43c98cfd0a6e1b",
+      "valid": true,
+      "baseline": 1408,
+      "improvement_percent": 6.3210227272727275,
+      "meets_0_1_percent": true,
+      "subsets_checked": 52395,
+      "file": "42-8-7.txt"
+    },
+    {
+      "n": 43,
+      "d": 8,
+      "w": 7,
+      "size": 1613,
+      "minimum_distance": 8,
+      "pairs_checked": 1300078,
+      "distance_histogram": {
+        "8": 117684,
+        "10": 287804,
+        "12": 563358,
+        "14": 331232
+      },
+      "sha256": "68c252fa21a10bb747d871db56fc3f33eafc8c1dce1638680753f5068e9a265e",
+      "valid": true,
+      "baseline": 1591,
+      "improvement_percent": 1.3827781269641735,
+      "meets_0_1_percent": true,
+      "subsets_checked": 56455,
+      "file": "43-8-7.txt"
+    }
+  ],
+  "total_pairs": 6394433,
+  "total_subsets": 374500
+}
