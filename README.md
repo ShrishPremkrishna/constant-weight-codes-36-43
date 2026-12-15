@@ -32,13 +32,13 @@ Each linked size is a lower bound on A(n,d,w). The row gives the length n and th
 | 57 | — | [6287](codes/57-8-7-6287.hex) | [605](codes/57-10-7-605.hex) | [2890](codes/57-10-8-2890.hex) |
 | 58 | — | [6635](codes/58-8-7-6635.hex) | — | [2957](codes/58-10-8-2957.hex) |
 | 59 | [1272](codes/59-8-6-1272.hex) | [6912](codes/59-8-7-6912.hex) | [638](codes/59-10-7-638.hex) | [3075](codes/59-10-8-3075.hex) |
-| 60 | — | [7146](codes/60-8-7-7146.hex) | [642](codes/60-10-7-642.hex) | [3141](codes/60-10-8-3141.hex) |
+| 60 | — | [7209](codes/60-8-7-7209.hex) | [642](codes/60-10-7-642.hex) | [3141](codes/60-10-8-3141.hex) |
 | 61 | — | — | [679](codes/61-10-7-679.hex) | [3354](codes/61-10-8-3354.hex) |
 | 62 | — | — | — | [3793](codes/62-10-8-3793.hex) |
 | 63 | — | — | — | [4306](codes/63-10-8-4306.hex) |
 | 64 | — | — | — | [4832](codes/64-10-8-4832.hex) |
 
-At (60,8,7) I’m still chasing 7,206. The gains at (59,10,8) and (60,10,8) are below 0.1% against the December 14, 2026 table. [Longer constructions](lifts/) use compact certificates.
+At (60,8,7) I reached 7,209 by splitting polynomial words into compatible pairs, then searching across all coordinates. The December 14, 2026 [table](https://aeb.win.tue.nl/codes/Andw.html) listed 7,206. [Longer constructions](lifts/) use compact certificates.
 
 ## How I search
 
